@@ -1,105 +1,38 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GameShop</title>
-
-    <!-- Google Font -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GameShop</title>
+<link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<header>
-    <div class="container">
-        <h1>🎮 GameShop</h1>
+<nav>
+  <h1>🎮 GameShop</h1>
+  <div>
+    <a href="index.html">Start</a>
+    <a href="products.html">Spiele</a>
+    <a href="contact.html">Kontakt</a>
+  </div>
+</nav>
 
-        <nav>
-            <a href="#">Start</a>
-            <a href="#">Spiele</a>
-            <a href="#">Angebote</a>
-            <a href="#">Kontakt</a>
-        </nav>
-    </div>
+<header class="hero">
+  <h2>Die besten Games 2026</h2>
+  <p>Entdecke neue Welten und Abenteuer</p>
 </header>
 
-<section class="hero">
-    <div class="hero-content">
-        <h2>Die besten Games zum besten Preis!</h2>
-        <p>Entdecke aktuelle Blockbuster und exklusive Angebote.</p>
-
-        <button class="btn">
-            Jetzt shoppen
-        </button>
-    </div>
+<section class="newsletter">
+  <h3>Newsletter</h3>
+  <input type="email" placeholder="E-Mail">
+  <button>Abonnieren</button>
 </section>
 
-<section class="games">
+<section class="grid-preview" id="preview"></section>
 
-    <h2>🔥 Beliebte Spiele</h2>
-
-    <div class="game-grid">
-
-        <div class="card">
-            <img src="https://via.placeholder.com/350x200" alt="Cyber Adventure">
-
-            <div class="card-content">
-                <h3>Cyber Adventure</h3>
-                <p>Action • Open World</p>
-
-                <div class="price">
-                    49,99 €
-                </div>
-
-                <button class="btn">
-                    Kaufen
-                </button>
-            </div>
-        </div>
-
-        <div class="card">
-            <img src="https://via.placeholder.com/350x200" alt="Speed Racer">
-
-            <div class="card-content">
-                <h3>Speed Racer</h3>
-                <p>Rennspiel</p>
-
-                <div class="price">
-                    39,99 €
-                </div>
-
-                <button class="btn">
-                    Kaufen
-                </button>
-            </div>
-        </div>
-
-        <div class="card">
-            <img src="https://via.placeholder.com/350x200" alt="Fantasy Kingdom">
-
-            <div class="card-content">
-                <h3>Fantasy Kingdom</h3>
-                <p>Fantasy RPG</p>
-
-                <div class="price">
-                    59,99 €
-                </div>
-
-                <button class="btn">
-                    Kaufen
-                </button>
-            </div>
-        </div>
-
-    </div>
-
-</section>
-
-<footer>
-    <p>© 2026 GameShop | Alle Rechte vorbehalten.</p>
-</footer>
+<script src="data.js"></script>
+<script src="script.js"></script>
 
 </body>
 </html>

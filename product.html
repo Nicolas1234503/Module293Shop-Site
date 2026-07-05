@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Produktdetails</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+  <h1>🎮 GameShop</h1>
+  <div>
+    <a href="index.html">Start</a>
+    <a href="products.html">Spiele</a>
+    <a href="contact.html">Kontakt</a>
+  </div>
+</nav>
+
+<section id="product-detail" class="product-detail"></section>
+
+<script src="data.js"></script>
+<script>
+const params = new URLSearchParams(window.location.search);
+const id = parseInt(params.get("id"));
+
+const product = products.find(p => p.id === id);
+
+const container = document.getElementById("product-detail");
+
+if (product) {
+  container.innerHTML = `
+    <div class="detail-card">
+      <img src="${product.image}" alt="${product.title}">
+
+      <div class="detail-info">
+        <h2>${product.title}</h2>
+        <p><strong>Kategorie:</strong> ${product.category}</p>
+        <p>${product.desc}</p>
+
+        <h3>${product.price} €</h3>
+
+        <button class="buy-btn">Jetzt kaufen</button>
+      </div>
+    </div>
+  `;
+} else {
+  container.innerHTML = "<h2>Produkt nicht gefunden</h2>";
+}
+</script>
+
+</body>
+</html>
